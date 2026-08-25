@@ -7,7 +7,7 @@
 ![Button Difficulty](https://img.shields.io/badge/Button-Impossible_to_Click-ffb6c1?style=for-the-badge)
 ![Made With](https://img.shields.io/badge/Made_With-Love_❤️-ff1493?style=for-the-badge)
 
-### *Because sometimes "I'm sorry" just isn't enough... you need interactive entertainment!* 🎭
+### *Because sometimes "ကိုကို အမျိုးသမီးလေးကိုစိတ်တိုးအောင်လုပ်မိလို့တောင်းပန်ပါတယ်ခ* 🎭
 
 
 ---
